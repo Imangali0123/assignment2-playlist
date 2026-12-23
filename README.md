@@ -23,6 +23,3 @@ Artist is immutable: all its fields are final and it has no setters, so the call
 **Why is the link between Playlist and Song an aggregation?**
 The playlist only holds references to songs that were created outside of it. A song keeps existing when it is removed or when the playlist is gone, and several playlists can share it.
 
-**One bug and how I fixed it**
-The code was written with AI help and passed all 21 checks on the first run, so I did not meet a bug in it.
-

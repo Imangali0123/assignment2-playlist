@@ -26,6 +26,3 @@ The playlist only holds references to songs that were created outside of it. A s
 **One bug and how I fixed it**
 The code was written with AI help and passed all 21 checks on the first run, so I did not meet a bug in it.
 
-## AI use
-
-Claude (Anthropic) wrote the code of all classes, Main, LabTests, the class diagram and the text of this README. AI code completion in the IDE was turned off.
